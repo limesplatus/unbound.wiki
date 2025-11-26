@@ -3,29 +3,30 @@ Welcome to the Unbound wiki!
 
 # Items
 ### Consumeables
-[Bomb](https://github.com/limesplatus/unbound/wiki/bomb)
-[Spectral Bottle](https://github.com/limesplatus/unbound/wiki/spectral-bottle)
-[Golden Beetroot](https://github.com/limesplatus/unbound/wiki/golden-beetroot)
-[Confetti](https://github.com/limesplatus/unbound/wiki/confetti)
-[Confusion Slime](https://github.com/limesplatus/unbound/wiki/confusion-slime)
-[Glow Slime](https://github.com/limesplatus/unbound/wiki/glow-slime)
+- [Bomb](https://github.com/limesplatus/unbound/wiki/bomb)
+- [Spectral Bottle](https://github.com/limesplatus/unbound/wiki/spectral-bottle)
+- [Golden Beetroot](https://github.com/limesplatus/unbound/wiki/golden-beetroot)
+- [Confetti](https://github.com/limesplatus/unbound/wiki/confetti)
+- [Confusion Slime](https://github.com/limesplatus/unbound/wiki/confusion-slime)
+- [Glow Slime](https://github.com/limesplatus/unbound/wiki/glow-slime)
 
 ### Equipment
-[Phantom Cloak](https://github.com/limesplatus/unbound/wiki/phantom-cloak)
-[Rabbit Boots](https://github.com/limesplatus/unbound/wiki/rabbit-boots)
-[Spectre Boots](https://github.com/limesplatus/unbound/wiki/spectre-boots)
-[Strider Boots](https://github.com/limesplatus/unbound/wiki/strider-boots)
-[Stealth Hood](https://github.com/limesplatus/unbound/wiki/stealth-hood)
-[Farmer Hat](https://github.com/limesplatus/unbound/wiki/farmer-hat)
+- [Phantom Cloak](https://github.com/limesplatus/unbound/wiki/phantom-cloak)
+- [Rabbit Boots](https://github.com/limesplatus/unbound/wiki/rabbit-boots)
+- [Spectre Boots](https://github.com/limesplatus/unbound/wiki/spectre-boots)
+- [Strider Boots](https://github.com/limesplatus/unbound/wiki/strider-boots)
+- [Stealth Hood](https://github.com/limesplatus/unbound/wiki/stealth-hood)
+- [Farmer Hat](https://github.com/limesplatus/unbound/wiki/farmer-hat)
 
 ### Tools
-[Magnet](https://github.com/limesplatus/unbound/wiki/magnet)
-[Bone Wand](https://github.com/limesplatus/unbound/wiki/bone-wand)
-[Sculk Radar](https://github.com/limesplatus/unbound/wiki/sculk-radar)
+- [Magnet](https://github.com/limesplatus/unbound/wiki/magnet)
+- [Bone Wand](https://github.com/limesplatus/unbound/wiki/bone-wand)
+- [Sculk Radar](https://github.com/limesplatus/unbound/wiki/sculk-radar)
 
 ### Amulets
-[Herding Amulet](https://github.com/limesplatus/unbound/wiki/herding-amulet)
-[Amulet of the Sea](https://github.com/limesplatus/unbound/wiki/amulet-of-the-sea)
-[Fire Amulet](https://github.com/limesplatus/unbound/wiki/fire-amulet)
-[Necrotic Amulet](https://github.com/limesplatus/unbound/wiki/necrotic-amulet)
-[Strider Statue](https://github.com/limesplatus/unbound/wiki/strider-statue)
+- [Herding Amulet](https://github.com/limesplatus/unbound/wiki/herding-amulet)
+- [Amulet of the Sea](https://github.com/limesplatus/unbound/wiki/amulet-of-the-sea)
+- [Fire Amulet](https://github.com/limesplatus/unbound/wiki/fire-amulet)
+- [Necrotic Amulet](https://github.com/limesplatus/unbound/wiki/necrotic-amulet)
+- [Strider Statue](https://github.com/limesplatus/unbound/wiki/strider-statue)
+
