@@ -4,7 +4,7 @@ A **Golden Beetroot** is a stackable, food item that takes elongated time to eat
 |---------------------------|----|
 | Stack Size                | 16 |   
 | Regeneration I  |  30 seconds |
-| Regeneration IV  |  8 ticks (0.4 seconds) |
+| Regeneration IV  |  10 ticks (0.4 seconds) |
 | Total Health Healed from Regeneration | 14 (**7** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Nutrition |  3  |  
 | Saturation | 9.6 |   
