@@ -8,7 +8,7 @@ A **Bomb** is a stackable, combat item. When thrown, it rolls on the ground for 
 |Damage Radius|  4 blocks  |  
 |Item Cooldown|  1.5 seconds  |  
 |Detonation|  24 ticks *(1.2 seconds)*|   
-|Dispensers|  Can Dispense|  
+|Dispensers|  ✓ Can Dispense|  
 
 
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/1d8c7a47-e159-481e-a519-848d58ce4a7c" />
