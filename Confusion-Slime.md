@@ -10,13 +10,13 @@ Mobs inflicted by confusion will attack based on vanilla aggression behavior; th
 |Item Cooldown|  1 second  |    
 |Dispensers|  ✓ Can Dispense|  
 
+<img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/4a6920cf-3fa8-40b4-bdb2-cf9b51a66ddc" />
 
-<img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/1d8c7a47-e159-481e-a519-848d58ce4a7c" />
 
 # Obtaining
 
 ## Craft
-Bombs can be crafted with the following recipe:
+Craft with the following recipe:
 
 <img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/52587925-a290-4666-89f7-02bff48caba4" />
 
