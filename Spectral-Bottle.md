@@ -16,7 +16,7 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 
 # Glowing Duration/Range Calculation
 
-Glowing range and duration is influenced by use of invisibility, invisibility and armor pieces, and sneaking.
+Glowing range and duration is influenced by whether the player inflicted glowing uses invisibility, invisibility and armor pieces, and sneaking.
 
 **Glowing Duration**
 - Default: 20 seconds
