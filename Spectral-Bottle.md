@@ -14,7 +14,7 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 |Item Cooldown|  1 second |  
 |Detonation|  15 ticks *(0.75 seconds)*|   
 |Ingame lore | *"Releases a powerful light, making mobs nearby glow"*|
-|Dispensers|  Can Dispense|  
+|Dispensers|  ✓ Can Dispense|  
 
 
 \* *Standard stats not including modification by invisibility or sneaking*
