@@ -1,4 +1,4 @@
-A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes mobs within 30 blocks glow for 20 seconds. It can also blind and damage mobs directly hit by it or very close to it when it flashes.
+A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes mobs within 25 blocks glow for 20 seconds. It can also blind and damage mobs directly hit by it or very close to it when it flashes.
 | STATS                     |    |  
 |---------------------------|----|
 | Stack Size                | 1 | 
