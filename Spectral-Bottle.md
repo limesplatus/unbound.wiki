@@ -2,8 +2,8 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 | STATS                     |    |  
 |---------------------------|----|
 | Stack Size                | 1 | 
-| Standard Glowing Duration|  20 seconds  |  
-| Standard Glowing Radius| 30 blocks  |  
+| * Glowing Duration|  20 seconds  |  
+| * Glowing Radius| 30 blocks  |  
 | Blindness Duration|  2.5 blocks  |    
 | Damage | 3 (**1.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 |Damage & Blindness Radius|  2.5 blocks  |  
@@ -11,6 +11,24 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 |Detonation|  15 ticks *(0.75 seconds)*|   
 
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/50b44242-0874-43c4-9357-65c9c66050fa" />
+
+\* *Standard stats not including modification by invisibility or sneaking*
+
+# Glowing Duration/Range Calculation
+
+Glowing range and duration is influenced by use of invisibility, invisibility and armor pieces, and sneaking.
+
+**Glowing Duration**
+- Default: 20 seconds
+- Subtracts 8 seconds if sneaking 
+- If invisible, overrides to 3 seconds
+- If invisible and with 1 or 0 armor pieces, 2 seconds
+
+**Glowing Range**
+- Default: 30 blocks
+- While invisible: for every empty armor slot, subtract 6 blocks
+
+<img width="1000" height="" alt="image" src="https://github.com/user-attachments/assets/9b212804-c327-420b-857a-d163f2ff9af4" />
 
 
 # Obtaining
