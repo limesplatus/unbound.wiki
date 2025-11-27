@@ -46,8 +46,8 @@ Glowing range and duration is influenced by whether the player inflicted glowing
 - If invisible and with 1 or 0 armor pieces, 2 seconds
 
 **Glowing Range**
-- Default: 30 blocks
-- While invisible: for every empty armor slot, subtract 6 blocks
+- Default: 25 blocks
+- While invisible: for every empty armor slot, subtract 5 blocks
 
 <img width="1000" height="" alt="image" src="https://github.com/user-attachments/assets/1b36dfee-ef20-4042-9c4d-fbcfbf39bfbb" />
 
