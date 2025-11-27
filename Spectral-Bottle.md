@@ -1,6 +1,6 @@
 A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes mobs within 25 blocks glow for 20 seconds. It can also blind and damage mobs directly hit by it or very close to it when it flashes.
 
-Ingame lore: *"Releases a powerful light, making mobs nearby glow"*
+
 
 
 | STATS                     |    |  
@@ -13,6 +13,7 @@ Ingame lore: *"Releases a powerful light, making mobs nearby glow"*
 |Damage & Blindness Radius|  2.5 blocks  |  
 |Item Cooldown|  1 second |  
 |Detonation|  15 ticks *(0.75 seconds)*|   
+|Ingame lore | *"Releases a powerful light, making mobs nearby glow"*|
 
 
 \* *Standard stats not including modification by invisibility or sneaking*
