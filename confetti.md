@@ -5,7 +5,6 @@ When dispensed from a dispenser downward, it will emit falling confetti in an un
 | STATS                     |    |  
 |---------------------------|----|
 | Stack Size                | 64 |   
-|Damage Radius|  4 blocks  |  
 |Item Cooldown|  None  |  
 |Dispensers|  Can Dispense|  
 
