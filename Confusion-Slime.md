@@ -9,6 +9,7 @@ Mobs inflicted by confusion will attack based on vanilla aggression behavior; th
 |Damage Radius|  5 blocks  |  
 |Item Cooldown|  1 second  |    
 |Dispensers|  ✓ Can Dispense|  
+|Ingame lore| *"When thown, mobs forget their targets and attack each other"*|  
 
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/4a6920cf-3fa8-40b4-bdb2-cf9b51a66ddc" />
 
