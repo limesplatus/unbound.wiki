@@ -6,10 +6,11 @@ When dispensed from a dispenser downward, it will emit falling confetti in an un
 |---------------------------|----|
 | Stack Size                | 64 |   
 |Item Cooldown|  None  |  
-|Dispensers|  Can Dispense|  
+|Dispensers|  ✓ Can Dispense|  
 
 
-<img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/1d8c7a47-e159-481e-a519-848d58ce4a7c" />
+<img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/6a9e18db-91ea-469b-9938-1566f66c22b0" />
+
 
 # Obtaining
 
