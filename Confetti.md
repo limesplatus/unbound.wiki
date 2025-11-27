@@ -15,5 +15,5 @@ When dispensed from a dispenser downward, it will emit falling confetti in an un
 # Obtaining
 
 ## Mob Loot
-Confetti is a guaranteed drop from Confetti Creepers, dropping exactly 8 when exploding
+Confetti is a guaranteed drop from [Confetti Creepers](https://github.com/limesplatus/unbound/wiki/Confetti-Creeper), dropping exactly 8 when exploding
 
