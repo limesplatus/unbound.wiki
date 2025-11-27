@@ -14,22 +14,6 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 
 \* *Standard stats not including modification by invisibility or sneaking*
 
-# Glowing Duration/Range Calculation
-
-Glowing range and duration is influenced by whether the player inflicted glowing uses invisibility, invisibility and armor pieces, and sneaking.
-
-**Glowing Duration**
-- Default: 20 seconds
-- Subtracts 8 seconds if sneaking 
-- If invisible, overrides to 3 seconds
-- If invisible and with 1 or 0 armor pieces, 2 seconds
-
-**Glowing Range**
-- Default: 30 blocks
-- While invisible: for every empty armor slot, subtract 6 blocks
-
-<img width="1000" height="" alt="image" src="https://github.com/user-attachments/assets/9b212804-c327-420b-857a-d163f2ff9af4" />
-
 
 # Obtaining
 
@@ -49,3 +33,21 @@ simple_dungeon
 
 forsaken:junk/jewels
 ```
+
+
+# Glowing Duration/Range Calculation
+
+Glowing range and duration is influenced by whether the player inflicted glowing uses invisibility, invisibility and armor pieces, and sneaking.
+
+**Glowing Duration**
+- Default: 20 seconds
+- Subtracts 8 seconds if sneaking 
+- If invisible, overrides to 3 seconds
+- If invisible and with 1 or 0 armor pieces, 2 seconds
+
+**Glowing Range**
+- Default: 30 blocks
+- While invisible: for every empty armor slot, subtract 6 blocks
+
+<img width="1359" height="506" alt="image" src="https://github.com/user-attachments/assets/1b36dfee-ef20-4042-9c4d-fbcfbf39bfbb" />
+
