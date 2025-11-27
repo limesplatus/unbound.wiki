@@ -1,14 +1,13 @@
 A **Confetti** is a stackable, item that releases confetti dust when thrown.
 
+When dispensed from a dispenser downward, it will emit falling confetti in an unmoving cloud that lasts longer than normal confetti
+
 | STATS                     |    |  
 |---------------------------|----|
-| Stack Size                | 16 |   
-| Rarity               | Common |  
-| Damage  (<=2.5 blks) | 12 (**6** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
-| Damage (<=4 blks)    | 6 (**3** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />)  |  
+| Stack Size                | 64 |   
 |Damage Radius|  4 blocks  |  
-|Item Cooldown|  1.5 seconds  |  
-|Detonation|  24 ticks *(1.2 seconds)*|   
+|Item Cooldown|  None  |  
+|Dispensers|  Can Dispense|  
 
 
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/1d8c7a47-e159-481e-a519-848d58ce4a7c" />
