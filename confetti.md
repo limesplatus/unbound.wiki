@@ -1,4 +1,4 @@
-A **Confetti** is a stackable, item that releases confetti dust when thrown.
+**Confetti** is a stackable, item that releases confetti dust when thrown.
 
 When dispensed from a dispenser downward, it will emit falling confetti in an unmoving cloud that lasts longer than normal confetti
 
