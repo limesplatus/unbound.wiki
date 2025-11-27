@@ -24,6 +24,7 @@ Craft with the following recipe:
 
 Bombs can also be found commonly in the following chest/container loot
 
-```abandoned_mineshaft
+```
+abandoned_mineshaft
 simple_dungeon
 ```
