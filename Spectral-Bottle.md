@@ -13,7 +13,6 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 
 \* *Standard stats not including modification by invisibility or sneaking*
 
-
 *"Releases a powerful light, making mobs nearby glow"*
 
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/50b44242-0874-43c4-9357-65c9c66050fa" />
