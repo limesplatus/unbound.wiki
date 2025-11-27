@@ -1,4 +1,4 @@
-**Confusion Slime** is a rare, unstackable combat item that when thrown at a group of mobs causes them to lose their targets and instead attack each other. Additionally, it inflicts brief slowness on mobs and nausea to players to close to where the slime landed.
+**Confusion Slime** is a rare, unstackable combat item that when thrown at a group of mobs causes them to lose their targets and instead attack each other. Additionally, it inflicts brief slowness on mobs and nausea to players near the slime impact.
 
 | STATS                     |    |  
 |---------------------------|----|
