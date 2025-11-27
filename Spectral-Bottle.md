@@ -10,7 +10,7 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 |Item Cooldown|  1 second |  
 |Detonation|  15 ticks *(0.75 seconds)*|   
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/50b44242-0874-43c4-9357-65c9c66050fa" />
+<img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/50b44242-0874-43c4-9357-65c9c66050fa" />
 
 
 # Obtaining
