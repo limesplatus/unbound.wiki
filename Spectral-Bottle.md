@@ -24,9 +24,10 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 # Obtaining
 
 ## Craft
-Spectral bottles can be crafted with the following recipe:
+Craft with the following recipe:
 
-??? insert image here
+
+<img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/72056277-7795-4009-9962-e505a4bd2cf6" />
 
 ## Chest Loot
 
