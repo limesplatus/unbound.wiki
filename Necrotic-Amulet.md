@@ -6,8 +6,9 @@ Amulets are equipped in the offhand and are unbreakable.
 | STATS                     |    |  
 |---------------------------|----|
 | Stack Size                | 1 |   
-| Attack Damage | +5 Attack Damage |  
-| Speed Level |  I  |   
+| Attack Damage | +5 (**+2.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
+| New Health | **3** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" /> (70% reduction) |  
+
 
 <img width="120" height="104" alt="image" src="https://github.com/user-attachments/assets/00509c30-e105-48e1-9a45-51656dbac01f" />
 
