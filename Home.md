@@ -29,12 +29,12 @@ Welcome to the Unbound wiki!
 - [Fire Amulet](https://github.com/limesplatus/unbound/wiki/fire-amulet)
 - [Necrotic Amulet](https://github.com/limesplatus/unbound/wiki/necrotic-amulet)
 
-## Mobs
+# Mobs
 
 - [Glow Slime](https://github.com/limesplatus/unbound/wiki/Glow-Slime)
 - [Confetti Creeper](https://github.com/limesplatus/unbound/wiki/Confetti-Creeper)
 
-## Blocks
+# Blocks
 - [Glow Lantern](https://github.com/limesplatus/unbound/wiki/glow-lantern)
 - [Strider Statue](https://github.com/limesplatus/unbound/wiki/strider-statue)
 
