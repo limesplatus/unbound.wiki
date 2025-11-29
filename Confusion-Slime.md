@@ -21,6 +21,6 @@ Mobs inflicted by confusion will attack based on vanilla aggression behavior; th
 ## Craft
 Craft with the following recipe:
 
-<img width="368" height="202" alt="image" src="https://github.com/user-attachments/assets/a31d1d25-d869-45c0-bb4c-e646f5bb43a9" />
+<img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/a31d1d25-d869-45c0-bb4c-e646f5bb43a9" />
 
 
