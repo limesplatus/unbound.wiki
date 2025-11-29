@@ -21,18 +21,6 @@ Mobs inflicted by confusion will attack based on vanilla aggression behavior; th
 ## Craft
 Craft with the following recipe:
 
-<img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/52587925-a290-4666-89f7-02bff48caba4" />
+<img width="368" height="202" alt="image" src="https://github.com/user-attachments/assets/a31d1d25-d869-45c0-bb4c-e646f5bb43a9" />
 
-## Chest Loot
 
-Bombs can also be found commonly in the following chest/container loot
-
-```abandoned_mineshaft
-ancient_city
-bastion_treasure
-pillager_outpost
-ruined_portal
-shipwreck_treasure
-simple_dungeon
-village_weaponsmith
-```
