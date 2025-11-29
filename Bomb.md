@@ -3,7 +3,7 @@ A **Bomb** is a stackable, combat item. When thrown, it rolls on the ground for 
 |---------------------------|----|
 | Stack Size                | 16 |   
 | Rarity               | Common |  
-| Damage  (<=2.5 blks) | 12 (**6** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
+| Damage  (<=2 blks) | 12 (**6** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Damage (<=4 blks)    | 6 (**3** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />)  |  
 |Damage Radius|  4 blocks  |  
 |Item Cooldown|  1.5 seconds  |  
