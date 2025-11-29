@@ -16,8 +16,8 @@ A **Golden Beetroot** is a stackable, food item that takes elongated time to eat
 ## Craft
 Craft with the following recipe:
 
+<img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/d8c7652f-97cf-437c-8a8f-80648f6deb3a" />
 
-<img width="369" height="205" alt="image" src="https://github.com/user-attachments/assets/b6da286f-fe4f-49a1-848e-cdd9fd48974e" />
 
 
 ## Chest Loot
