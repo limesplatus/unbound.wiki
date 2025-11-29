@@ -7,7 +7,7 @@ A **Spectral Bottle** is a non-stackable, utility item that when thrown, makes m
 |---------------------------|----|
 | Stack Size                | 1 | 
 | * Glowing Duration|  20 seconds  |  
-| * Glowing Radius| 30 blocks  |  
+| * Glowing Radius| 25 blocks  |  
 | Blindness Duration|  2 seconds|    
 | Damage | 3 (**1.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 |Damage & Blindness Radius|  2.5 blocks  |  
