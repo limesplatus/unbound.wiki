@@ -6,7 +6,7 @@ Amulets are equipped in the offhand and are unbreakable.
 | STATS                     |    |  
 |---------------------------|----|
 | Stack Size                | 1 |   
-| Speed Effect Radius | 7 blocks |  
+| Attack Damage | +5 Attack Damage |  
 | Speed Level |  I  |   
 
 <img width="120" height="104" alt="image" src="https://github.com/user-attachments/assets/00509c30-e105-48e1-9a45-51656dbac01f" />
