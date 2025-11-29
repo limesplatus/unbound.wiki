@@ -25,6 +25,7 @@ Craft with the following recipe:
 Can be be found commonly in the following chest/container loot
 
 ```
+village_butcher
 abandoned_mineshaft
 simple_dungeon
 ```
