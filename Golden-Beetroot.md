@@ -22,7 +22,7 @@ Craft with the following recipe:
 
 ## Chest Loot
 
-Bombs can also be found commonly in the following chest/container loot
+Can be be found commonly in the following chest/container loot
 
 ```
 abandoned_mineshaft
