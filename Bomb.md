@@ -1,4 +1,4 @@
-A **Bomb** is a stackable, combat item. When thrown, it rolls on the ground for 24 ticks before detonating and exploding, dealing damage to nearby mobs.
+A **Bomb** is a stackable, combat item. When thrown, it rolls on the ground for 1 second before detonating and exploding, dealing damage to nearby mobs.
 | STATS                     |    |  
 |---------------------------|----|
 | Stack Size                | 16 |   
@@ -7,7 +7,7 @@ A **Bomb** is a stackable, combat item. When thrown, it rolls on the ground for 
 | Damage (<=4 blks)    | 6 (**3** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />)  |  
 |Damage Radius|  4 blocks  |  
 |Item Cooldown|  1.5 seconds  |  
-|Detonation|  24 ticks *(1.2 seconds)*|   
+|Detonation|  20 ticks *(1 second)*|   
 |Dispensers|  ✓ Can Dispense|  
 
 
