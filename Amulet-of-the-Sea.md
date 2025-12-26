@@ -13,6 +13,10 @@ Amulets are equipped in the offhand and are unbreakable.
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/b2568b8e-9b95-4eaa-9477-dfe1973fa443" />
 
 
+# Dolphin Jump
+
+While dashing, a player can dash to the surface and jump high out of the water to perform a dolphin jump. Directionality and time during dash affects the jump strength of the dolphin jump. Horizontal momentum is maintained.
+
 # Obtaining
 
 ## Craft
