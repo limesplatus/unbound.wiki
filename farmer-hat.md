@@ -11,7 +11,7 @@
 | Enchantable | ✓ |
 | Zombie Detection Range Reduction | -9 blocks  |  
 
-<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/0af6b7c4-b280-4d4f-8c2f-70d7c7483995" />
+<img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/0af6b7c4-b280-4d4f-8c2f-70d7c7483995" />
 
 # Obtaining
 
