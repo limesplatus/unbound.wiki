@@ -23,3 +23,8 @@ A **Dash Pogo** can be performed by dashing, hitting a mob, and pressing your ba
 
 Timing your dash pogo right before you hit the ground allows you to jump and combine your jump height with the pogo boost.
 
+# Craft
+
+Craft with the following recipe:
+
+<img width="371" height="203" alt="image" src="https://github.com/user-attachments/assets/d63d679e-1247-433b-bd59-48066c18242e" />
