@@ -10,6 +10,7 @@ Perform a charge jump by holding sneak, then jump
 | Durability |  ∞ Unbreakable |  
 | Durability (if enchanted) |  150 |  
 | Enchantable | ✓ |
+| Jump height | 3 blocks |  
 | Jump charge time | 3 ticks *(0.15 seconds)* |  
 
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/7f8a37ff-c58a-45be-bb1f-8a4b5dd59caa" />
