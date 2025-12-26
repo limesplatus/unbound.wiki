@@ -4,7 +4,7 @@
 
 | STATS                     |    |  
 |---------------------------|----|
-| Armor                | 3 | 
+| Armor                | 0 | 
 | Slot | Head | 
 | Durability |  ∞ Unbreakable |  
 | Durability (when enchanted) | 60 |  
