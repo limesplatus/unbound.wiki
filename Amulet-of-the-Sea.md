@@ -9,9 +9,14 @@ Amulets are equipped in the offhand and are unbreakable.
 | Stack Size                | 1 |   
 | Dash distance               | 21.2 blocks |   
 | Oxygen regeneration            | 8 bubbles |   
+| Dash cooldown            | 70 ticks (3.5 seconds) |   
 
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/b2568b8e-9b95-4eaa-9477-dfe1973fa443" />
 
+
+# Water Dash
+
+Perform a Water Dash by swimming and pressing your jump key
 
 # Dolphin Jump
 
