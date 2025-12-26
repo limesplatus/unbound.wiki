@@ -35,3 +35,7 @@ Craft with the following recipe:
 # Interactions
 
 - Spears can be paired with this to deal high damage
+
+### Trivia
+
+- Originally part of Spellbound Weapons as the Golden Sea Blade
