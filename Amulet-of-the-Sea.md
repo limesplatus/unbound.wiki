@@ -34,5 +34,4 @@ Craft with the following recipe:
 
 # Interactions
 
-- Spears with lunge cannot be used underwater, but the effect can be recreated with this amulet equipped. 
-
+- Spears can be paired with this to deal high damage
