@@ -1,6 +1,6 @@
 A **Glow Slime Ball** is an item dropped from [Glow Slimes](https://github.com/limesplatus/unbound/wiki/Glow-Slime) used to create [Glow Lanterns](https://github.com/limesplatus/unbound/wiki/Glow-Lantern). It can be applied to glow lanterns up to 4 times to extend their glow duration.
 
-Glow slime can also be converted into slimeballs in a water cauldron.
+Glow Slime Balls can also be converted into slimeballs in a water cauldron.
 
 | STATS                     |    |  
 |---------------------------|----|
