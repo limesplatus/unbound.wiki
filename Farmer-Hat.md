@@ -1,4 +1,4 @@
-**Farmer Hat** is a head equippable, utility item that increases crop placement efficiency by placing an additional crop next to the one you place. It also reduces the range of visibility of zombies near you by -9 blocks.
+**Farmer Hat** is a head equippable, utility item that increases crop placement efficiency by placing an additional crop next to the one you place. It also reduces the range of visibility of zombies near you by -9 blocks. It provides no armor.
 
 
 
