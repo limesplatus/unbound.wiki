@@ -1,7 +1,7 @@
 
 **Confetti Creepers** are a rare, slightly faster variant of creepers that spawn throughout the overworld. They can explode with confetti when getting too close, but will also explode when damaged, with no way to prevent the explosion. However, unlike regular creepers, they do not grief blocks.
 
-<img width="700" height="" alt="image" src="https://github.com/user-attachments/assets/37d365aa-41e1-4aa8-aa8d-d90dab0f4d7b" />
+<img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/37d365aa-41e1-4aa8-aa8d-d90dab0f4d7b" />
 
 | STATS                     |    |  
 |---------------------------|----|
