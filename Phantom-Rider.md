@@ -1,6 +1,8 @@
 
 **Phantom Riders** are skeletons that ride phantoms through the air during thunderstorms, shooting arrows and also bombs from the air when high above the ground. Similar to Skeleton Horsemen, they spawn as a chance from nearby lightning strikes.
 
+<img width="1000" height="" alt="image" src="https://github.com/user-attachments/assets/9e68a79c-32d0-4518-9044-93958594bb14" />
+
 | STATS                     |    |  
 |---------------------------|----|
 | Spawns | 2 Skeletons, 2 Phantoms|  
@@ -9,13 +11,10 @@
 | Skeleton Health | 20 (**10** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Phantom Health | 20 (**10** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Bomb Stats | [Based on Bomb Item](https://github.com/limesplatus/unbound/wiki/Bomb)|  
-| |  4 blocks  |  
-|Item Cooldown|  1.5 seconds  |  
+||  1.5 seconds  |  
 |Detonation|  20 ticks *(1 second)*|   
 |Dispensers|  ✓ Can Dispense|  
 fab" />
-
-<img width="1000" height="" alt="image" src="https://github.com/user-attachments/assets/9e68a79c-32d0-4518-9044-93958594bb14" />
 
 
 
