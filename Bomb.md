@@ -33,3 +33,5 @@ shipwreck_treasure
 simple_dungeon
 village_weaponsmith
 ```
+
+They can also be dropped by [Phantom Riders](https://github.com/limesplatus/unbound/wiki/Phantom-Rider)
