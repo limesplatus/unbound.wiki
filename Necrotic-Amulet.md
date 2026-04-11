@@ -13,8 +13,10 @@ Amulets are equipped in the offhand and are unbreakable.
 <img width="120" height="104" alt="image" src="https://github.com/user-attachments/assets/00509c30-e105-48e1-9a45-51656dbac01f" />
 
 # Obtaining
-Necrotic Amulet has a 1/3 chance of generating in Bastion Remnant treasure loot
+## Chests
 
+Necrotic Amulet has a 1/3 chance of generating in Bastion Remnant treasure loot
+`bastion_treasure`
 # Interactions
 
 - The necrotic attack damage buff is influenced by critical hits' +50% damage, allowing one to deal 7.5 damage.
