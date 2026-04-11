@@ -15,7 +15,7 @@ A **Fairy** is a small, flying companion mob spawned out of a [Fairy in a Bottle
 
 # Home Position & Idle Movement
 
-The home position, where a Fairy wanders around, is set when summoning it from a bottle or when leashing, then unleashing it with a leaed
+The home position, where a Fairy wanders around, is set when summoning it from a bottle or when leashing, then unleashing it with a lead
 
 # Lighting
 
