@@ -16,7 +16,7 @@
 
 To perform a lava jump, press your jump key right before making contact with lava. Lava jumps have a 50% chance of consuming 1 durability.
 
-The height you fall determines the strength of your lava jump. There are 4 lava jump strength levels. When at levels 3-4, an additional third jump can be performed.
+The height you fall determines the strength of your lava jump. There are 4 lava jump strength levels. When at levels 3-4, an additional third jump can be performed. The last available jump being used up is indicated by a burning sound.
 - Level 1 - Falling 0-8 blocks, checks 1 block below
 - Level 2 - Falling 8-20 blocks, checks 2 block below
 - Level 3 - Falling 20-35 blocks, checks 2.5 block below
