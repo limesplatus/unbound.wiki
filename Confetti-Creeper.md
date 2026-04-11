@@ -1,5 +1,5 @@
 
-**Confetti Creepers** are a rare, slightly faster variant of creepers that spawn throughout the overworld, replacing a creeper spawn and dropping [Confetti Balls](https://github.com/limesplatus/unbound/wiki/Confetti-Creeper). They can explode with confetti when getting too close, but will also explode when afflicted 5 damage, with no way to prevent the explosion. However, unlike regular creepers, they do not grief blocks, and will drop its loot upon exploding.
+**Confetti Creepers** are a rare, slightly faster variant of creepers that spawn throughout the overworld, replacing a creeper spawn and dropping [Confetti](https://github.com/limesplatus/unbound/wiki/Confetti). They can explode with confetti when getting too close, but will also explode when afflicted 5 damage, with no way to prevent the explosion. However, unlike regular creepers, they do not grief blocks, and will drop its loot upon exploding.
 
 <img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/37d365aa-41e1-4aa8-aa8d-d90dab0f4d7b" />
 
@@ -21,5 +21,5 @@ A larger confetti explosion is launched when a powered Confetti Creeper explodes
 
 # Loot
 
-8 [Confetti Balls](https://github.com/limesplatus/unbound/wiki/Confetti-Creeper) and vanilla gunpowder creeper loot rates drop upon explosion
-An additional +8 [Confetti Balls](https://github.com/limesplatus/unbound/wiki/Confetti) are dropped when charged by lightning.
+8 [Confetti](https://github.com/limesplatus/unbound/wiki/Confetti) and vanilla gunpowder creeper loot rates drop upon explosion
+An additional +8 [Confetti](https://github.com/limesplatus/unbound/wiki/Confetti) are dropped when charged by lightning.
