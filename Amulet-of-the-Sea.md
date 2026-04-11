@@ -1,5 +1,4 @@
-<- [Home](https://github.com/limesplatus/unbound/wiki)
-
+c
 **Amulet of the Sea** is an amulet item that when equipped, allows the player to perform a water dash. It also grants oxygen to the player upon killing mobs with it and gives a slight water movement efficiency buff.
 
 
