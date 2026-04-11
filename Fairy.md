@@ -2,8 +2,6 @@ A **Fairy** is a small, flying companion mob spawned out of a [Fairy in a Bottle
 
 <img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/d8189326-42da-472a-a1f9-f4e58f51f3d8" />
 
-# Obtaining
-
 
 | STATS                     |    |  
 |---------------------------|----|
@@ -12,6 +10,18 @@ A **Fairy** is a small, flying companion mob spawned out of a [Fairy in a Bottle
 | Search I - Ore Search Range| 12 blocks |  
 | Search  II - Ore search from players' eyes | 32 blocks| 
 | Loot | None |
+
+
+# Obtaining
+
+## Chest Loot
+
+Fairies can also found commonly in the following chest/container loot
+
+```
+terralith:mage/treasure
+```
+
 
 # Home Position & Idle Movement
 
