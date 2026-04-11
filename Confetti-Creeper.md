@@ -6,8 +6,7 @@
 | STATS                     |    |  
 |---------------------------|----|
 | Spawn Variant Chance| 4% | 
-| Confetti Balls Dropped | 12 | 
-| Confetti Balls Dropped<br>While powered by lightning | 20 | 
+| Loot | [8 Confetti](https://github.com/limesplatus/unbound/wiki/Confetti)<br> [20 Confetti](https://github.com/limesplatus/unbound/wiki/Confetti) when powered by lightning|
 | Health | 5 (**2.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |
 | Explosion Radius | 5.5 blocks | 
 | Max Explosion Damage<br> *<=1 blocks*| 25 (**12.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |    
