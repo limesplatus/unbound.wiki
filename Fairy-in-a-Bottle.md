@@ -7,7 +7,7 @@ A **Fairy in a Bottle** is an item that when used, summons a [Fairy](https://git
 
 ## Chest Loot
 
-Find this item in the following chest/container loot
+Find this item as a chance in the following chest/container loot
 
 ```
 simple_dungeon (monster rooms)
