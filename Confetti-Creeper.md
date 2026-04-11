@@ -18,7 +18,3 @@ Confetti creepers can be charged (powered) with lightning like regular creepers.
 
 A larger confetti explosion is launched when a powered Confetti Creeper explodes. 
 
-# Loot
-
-8 [Confetti](https://github.com/limesplatus/unbound/wiki/Confetti) and vanilla gunpowder creeper loot rates drop upon explosion
-An additional +8 [Confetti](https://github.com/limesplatus/unbound/wiki/Confetti) are dropped when charged by lightning.
