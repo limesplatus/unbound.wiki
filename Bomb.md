@@ -1,3 +1,5 @@
+<- [Home](https://github.com/limesplatus/unbound/wiki)
+
 A **Bomb** is a stackable, combat item. When thrown, it rolls on the ground for 1 second before detonating and exploding, dealing damage to nearby mobs.
 | STATS                     |    |  
 |---------------------------|----|
