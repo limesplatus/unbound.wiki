@@ -9,6 +9,6 @@ Find this item in the following chest/container loot
 
 ```
 simple_dungeon (monster rooms)
-terralith:mage/treasure (spires)
+terralith:mage/treasure (mage complex towers)
 ```
 
