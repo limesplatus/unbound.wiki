@@ -10,7 +10,7 @@ To balance their high power, they are stackable only to 16 rather than 64.
 | STATS                     |    |  
 |---------------------------|----|
 | Stack Size                | 16 |   
-| Damage  | 11-16 (**5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |   
+| Damage  | 11-16 (**5.5-8** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |   
 |Damage Radius|  4 blocks  |  
 |Item Cooldown|  1.5 seconds  |  
 |Detonation|  20 ticks *(1 second)*|   
