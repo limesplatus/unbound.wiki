@@ -16,6 +16,7 @@ Amulets are equipped in the offhand and are unbreakable.
 ## Chests
 
 Necrotic Amulet has a 1/3 chance of generating in Bastion Remnant treasure loot
+
 `bastion_treasure`
 # Interactions
 
