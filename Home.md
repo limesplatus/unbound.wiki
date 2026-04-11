@@ -35,6 +35,7 @@ Welcome to the Unbound wiki!
 - [Glow Slime](https://github.com/limesplatus/unbound/wiki/Glow-Slime)
 - [Confetti Creeper](https://github.com/limesplatus/unbound/wiki/Confetti-Creeper)
 - [Phantom Rider](https://github.com/limesplatus/unbound/wiki/Phantom-Rider)
+- [Fairy](https://github.com/limesplatus/unbound/wiki/Fairy)
 
 # Blocks
 - [Glow Lantern](https://github.com/limesplatus/unbound/wiki/glow-lantern)
