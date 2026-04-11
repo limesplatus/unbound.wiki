@@ -16,7 +16,7 @@
 |Dispensers|  ✓ Can Dispense|  
 fab" />
 
-<img width="16" src="https://github.com/user-attachments/assets/8c8203a0-54fe-4385-b0b8-d0d263ee50a5" />) *1 hour without sleep (time since last rest)
+<img width="16" src="https://github.com/user-attachments/assets/8c8203a0-54fe-4385-b0b8-d0d263ee50a5" />) *1 hour without sleep (time since last rest)*
 
 
 # Spawning
