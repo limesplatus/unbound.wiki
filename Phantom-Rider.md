@@ -3,9 +3,6 @@
 
 <img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/9e68a79c-32d0-4518-9044-93958594bb14" />
 
-
-<img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/9e68a79c-32d0-4518-9044-93958594bb14" />
-
 | STATS                     |    |  
 |---------------------------|----|
 | Spawns | 2 Skeletons, 2 Phantoms|  
