@@ -7,7 +7,7 @@
 | Slot | Feet | 
 | Durability |  429 |  
 | Enchantable | ✓ |
-| Speed Boost | +20% |  
+| Speed Boost | +25% |  
 | Speed Boost Charge Time | 30 ticks (1.5 seconds) |  
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/0ece66d8-0515-4ab9-9aba-ec8d24312794" />
