@@ -16,11 +16,7 @@ A **Fairy** is a small, flying companion mob spawned out of a [Fairy in a Bottle
 
 ## Chest Loot
 
-Fairies can also found commonly in the following chest/container loot
-
-```
-terralith:mage/treasure
-```
+Fairies are summoned from a [Fairy in a Bottle](https://github.com/limesplatus/unbound/wiki/Fairy-in-a-Bottle)
 
 
 # Home Position & Idle Movement
