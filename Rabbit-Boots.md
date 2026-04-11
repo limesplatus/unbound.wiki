@@ -5,7 +5,7 @@ Perform a charge jump by holding sneak, then jump
 
 | STATS                     |    |  
 |---------------------------|----|
-| Armor                | 2 | 
+| Armor                | 1 | 
 | Slot | Feet | 
 | Durability |  ∞ Unbreakable |  
 | Durability (if enchanted) |  150 |  
