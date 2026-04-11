@@ -13,8 +13,6 @@ A **Fairy** is a small, flying companion mob spawned out of a [Fairy in a Bottle
 | Search  II - Ore search from players' eyes | 32 blocks| 
 | Loot | None |
 
-<img width="16" src="https://github.com/user-attachments/assets/8c8203a0-54fe-4385-b0b8-d0d263ee50a5" /> = *1 hour without sleep*
-
 # Home Position & Idle Movement
 
 The home position, where a Fairy wanders around, is set when summoning it from a bottle or when leashing, then unleashing it with a leaed
