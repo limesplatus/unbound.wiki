@@ -5,6 +5,17 @@ A **Stealth Hood** is a head-equipable movement item that grants a short speed b
 
 
 
+# Obtaining
+
+## Chest Loot
+
+Find as a guaranteed item in the following chest/container loot
+
+```
+igloo_chest
+terralith:spire/treasure
+```
+
 
 
 <img width="700" height="" alt="image" src="https://github.com/user-attachments/assets/254af050-be53-46e1-8bbb-14428247045a" />
