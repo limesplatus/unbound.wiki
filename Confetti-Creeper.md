@@ -22,3 +22,4 @@ A larger confetti explosion is launched when a powered Confetti Creeper explodes
 # Loot
 
 8 [Confetti Balls](https://github.com/limesplatus/unbound/wiki/Confetti-Creeper) and vanilla gunpowder creeper loot rates drop upon explosion
+
