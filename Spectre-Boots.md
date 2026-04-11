@@ -24,8 +24,8 @@ Direction is determined based on the player's horizontal rotation. After 30 tick
 
 Craft with the following recipe:
 
+<img width="516" height="277" alt="image" src="https://github.com/user-attachments/assets/02f7657a-6f7a-43b1-bdde-265d7540df83" />
 
-<img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/1b1352eb-b3e2-4f5a-b389-773075e9d576" />
 
 ## Trivia
 
