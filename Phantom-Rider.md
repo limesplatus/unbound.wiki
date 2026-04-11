@@ -11,9 +11,7 @@
 | Skeleton Health | 20 (**10** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Phantom Health | 20 (**10** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Bomb Stats | [Based on Bomb Item](https://github.com/limesplatus/unbound/wiki/Bomb)|  
-||  1.5 seconds  |  
-|Detonation|  20 ticks *(1 second)*|   
-|Dispensers|  ✓ Can Dispense|  
+
 fab" />
 
 <img width="16" src="https://github.com/user-attachments/assets/8c8203a0-54fe-4385-b0b8-d0d263ee50a5" /> = *1 hour without sleep*
