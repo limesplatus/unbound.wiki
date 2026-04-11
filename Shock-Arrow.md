@@ -24,6 +24,8 @@ To balance their high power, they are stackable only to 16 rather than 64.
 
 ## Mob Loot
 
-Shock Arrows are a guaranteed drop when killing a skeleton with a charged creeper explosion. Upon killing a [Phantom Rider](https://github.com/limesplatus/unbound/wiki/Phantom-Rider), 3 Shock Arrows are dropped
+Killing a skeleton with a charged creeper explosion drops 1 Shock Arrow.
+
+ Upon killing a [Phantom Rider](https://github.com/limesplatus/unbound/wiki/Phantom-Rider), 3 Shock Arrows are dropped
 
 
