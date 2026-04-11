@@ -32,6 +32,9 @@ ruined_portal
 shipwreck_treasure
 simple_dungeon
 village_weaponsmith
+
+terralith:desert_outpost
+
 ```
 
 They can also be dropped by [Phantom Riders](https://github.com/limesplatus/unbound/wiki/Phantom-Rider)
