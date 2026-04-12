@@ -1,5 +1,5 @@
 
-**Phantom Riders** are skeletons that ride phantoms through the air during thunderstorms, shooting arrows and also bombs from the air when high above the ground. Similar to Skeleton Horsemen, they spawn as a chance from nearby lightning strikes, spawning groups of 2.
+**Phantom Riders** are skeletons that ride phantoms through the air during thunderstorms, shooting arrows and also bombs from the air when high above the ground. Similar to Skeleton Horsemen, they spawn as a chance from nearby lightning strikes, spawning in groups of 2.
 
 <img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/9e68a79c-32d0-4518-9044-93958594bb14" />
 
