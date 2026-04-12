@@ -15,6 +15,10 @@
 
 # Obtaining
 
-## Craft
+## Trading
 
-Farmer hats can be obtained by buying it for 15 emeralds from a level 3 Farmer villager or by killing a Farmer Zombie Villager 
+Farmer hats can be obtained by buying it for 15 emeralds from a level 3 Farmer villager
+
+## Loot
+
+Killing a Farmer Zombie Villager 
