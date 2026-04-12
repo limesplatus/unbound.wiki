@@ -40,6 +40,7 @@ bastion_treasure
 simple_dungeon
 
 forsaken:junk/jewels
+structory:library/high
 ```
 
 
