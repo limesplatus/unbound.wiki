@@ -30,5 +30,8 @@ abandoned_mineshaft
 simple_dungeon
 
 terralith:village/fortified/food
+terralith:village/fortified/generic
+structory:mood/farmer
+structory:outcast/settlement
 
 ```
