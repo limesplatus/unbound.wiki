@@ -1,4 +1,4 @@
-A **Glow Slime** is an aggressive variant of slimes with increased health that spawn in deepslate caves. When approached or attacked by players, charge, and release a damaging toxic gas. Unlike regular slimes they do not split into small ones on death.
+A **Glow Slime** is an aggressive variant of slimes with increased health that spawns in deepslate caves. When approached or attacked by players, charges, and release a damaging toxic gas. Unlike regular slimes they do not split into small ones on death.
 
 <img width="600" height="" alt="image" src="https://github.com/user-attachments/assets/853ea4ab-e84c-492c-8a61-2d212651a4b1" />
 
