@@ -35,6 +35,9 @@ village_weaponsmith
 
 terralith:desert_outpost
 structory:outcast/bandit/desert
+structory:outcast/boat/loot
+terralith:underground/chest
+terralith:village/fortified/smith
 
 ```
 
