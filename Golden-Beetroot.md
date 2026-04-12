@@ -29,4 +29,6 @@ village_butcher
 abandoned_mineshaft
 simple_dungeon
 
+terralith:village/fortified/food
+
 ```
