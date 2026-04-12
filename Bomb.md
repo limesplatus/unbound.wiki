@@ -34,6 +34,7 @@ simple_dungeon
 village_weaponsmith
 
 terralith:desert_outpost
+structory:outcast/bandit/desert
 
 ```
 
