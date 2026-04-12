@@ -8,7 +8,7 @@ Welcome to the Unbound wiki!
 - [Golden Beetroot](https://github.com/limesplatus/unbound/wiki/golden-beetroot)
 - [Confetti](https://github.com/limesplatus/unbound/wiki/confetti)
 - [Confusion Slime](https://github.com/limesplatus/unbound/wiki/confusion-slime)
-- [Glow Slime](https://github.com/limesplatus/unbound/wiki/Glow-Slime-Ball)
+- [Glow Slime Ball](https://github.com/limesplatus/unbound/wiki/Glow-Slime-Ball)
 - [Shock Arrow](https://github.com/limesplatus/unbound/wiki/Shock-Arrow)
 
 ### Equipment
