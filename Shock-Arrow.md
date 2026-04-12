@@ -28,4 +28,8 @@ Killing a skeleton with a charged creeper explosion drops 1 Shock Arrow.
 
  Upon killing a [Phantom Rider](https://github.com/limesplatus/unbound/wiki/Phantom-Rider), 3 Shock Arrows are dropped
 
+## Chests
 
+Find in these chests/container loot
+
+`terralith:village/fortified/archer`
