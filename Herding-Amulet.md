@@ -17,7 +17,7 @@ Shepherd villagers will trade Herding Amulets for 15 emeralds at Novice level (1
 
 
 
-<img width="800" height="" alt="image" src="https://github.com/user-attachments/assets/c23246e3-e8d4-48ab-a271-01fbe15987cf" />
+<img width="700" height="" alt="image" src="https://github.com/user-attachments/assets/c23246e3-e8d4-48ab-a271-01fbe15987cf" />
 
 
 *Herding Amulet model when equipped on the player*
