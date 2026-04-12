@@ -14,7 +14,7 @@
 
 # Behavior
 
-Confetti Creepers explode They can explode with confetti when getting too close, but will also explode when afflicted 5 damage, with no way to prevent the explosion. However, unlike regular creepers, they do not grief blocks, and will drop its loot upon exploding.
+Confetti Creepers explode with confetti when getting too close, but will also explode when afflicted 5 damage, with no way to prevent the explosion. However, unlike regular creepers, they do not grief blocks, and will drop its loot upon exploding.
 
 # Charging
 
