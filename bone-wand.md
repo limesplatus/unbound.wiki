@@ -1,0 +1,1 @@
+A **Bone Wand** is a mainhand/offhand tool used to place temporary bone blocks within a short range
