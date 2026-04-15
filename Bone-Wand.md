@@ -1,7 +1,5 @@
 A **Bone Wand** is a mainhand/offhand tool used to place temporary bone blocks within a short range directly in front of you. Unlike regular block placement, it does not require placement on a surface, allowing for mid-air block placement and bridging. 
 
-Wand bone blocks do not drop as an item when mined.
-
 
 
 | STATS                     |    |  
@@ -32,6 +30,8 @@ If sneaking & motionless while using, the Bone Wand will create a bone block wal
 Active bone blocks can be broken instantly by their owner from a distance by triple sneaking
 
 # Bone Block Breaking
+
+Wand bone blocks do not drop as an item when mined.
 
 Wand bone blocks break after 3 seconds (increased if enchanted), but can also be broken by projectiles like arrows and tridents.
 - Projectiles that break it are `#impact_projectiles` tagged
