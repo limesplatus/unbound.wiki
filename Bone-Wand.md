@@ -37,3 +37,7 @@ Wand bone blocks do not drop as an item when mined.
 
 Wand bone blocks break after 3 seconds (increased if enchanted), but can also be broken by projectiles like arrows and tridents.
 - Projectiles that break it are `#impact_projectiles` tagged
+
+# Obtaining
+
+Obtain as a 1/6 chance from Ancient City chests
