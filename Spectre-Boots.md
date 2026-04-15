@@ -6,6 +6,7 @@
 | Armor                | 3 | 
 | Slot | Feet | 
 | Durability |  429 |  
+| Repair Item | Iron Boots | 
 | Enchantable | ✓ |
 | Speed Boost | +25% |  
 | Speed Boost Charge Time | 30 ticks (1.5 seconds) |  
