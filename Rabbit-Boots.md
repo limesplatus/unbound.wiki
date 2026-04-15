@@ -9,6 +9,7 @@ Perform a charge jump by holding sneak, then jump
 | Slot | Feet | 
 | Durability |  ∞ Unbreakable |  
 | Durability (if enchanted) |  150 |  
+| Repair Item | Leather Boots |
 | Enchantable | ✓ |
 | Jump height | 3 blocks |  
 | Jump charge time | 3 ticks *(0.15 seconds)* |  
