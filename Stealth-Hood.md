@@ -10,6 +10,7 @@ A **Stealth Hood** is a head-equipable movement item that grants a short speed b
 | Slot | Head | 
 | Durability |  ∞ Unbreakable |  
 | Durability (if enchanted) |  150 |  
+| Repair Item | Leather Cap |
 | Enchantable | ✓ |
 | Speed Boost Level | II |  
 | Speed Boost Duration | 3 seconds |  
