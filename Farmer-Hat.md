@@ -7,7 +7,8 @@
 | Armor                | 0 | 
 | Slot | Head | 
 | Durability |  ∞ Unbreakable |  
-| Durability (when enchanted) | 60 |  
+| Durability (when enchanted) | 60 | 
+| Repair Item | Leather Cap | 
 | Enchantable | ✓ |
 | Zombie Detection Range Reduction | -9 blocks  |  
 
