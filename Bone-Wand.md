@@ -1,5 +1,7 @@
 A **Bone Wand** is a mainhand/offhand tool used to place temporary bone blocks within a short range directly in front of you. Unlike regular block placement, it does not require placement on a surface, allowing for mid-air block placement and bridging. 
 
+Wand bone blocks do not drop as an item when mined.
+
 
 
 | STATS                     |    |  
