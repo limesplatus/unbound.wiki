@@ -40,4 +40,6 @@ Wand bone blocks break after 3 seconds (increased if enchanted), but can also be
 
 # Obtaining
 
+### Chests
+
 Obtain as a 1/6 chance from Ancient City chests
