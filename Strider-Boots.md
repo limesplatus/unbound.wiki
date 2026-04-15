@@ -6,6 +6,7 @@
 | Armor                | 2 | 
 | Slot | Feet | 
 | Durability |  429 |  
+| Repair Item | Iron Boots | 
 | Enchantable | ✓ |
 | Lava Jump Cooldown | 50 ticks (2.5 seconds)  |  
 
