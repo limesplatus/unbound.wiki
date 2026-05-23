@@ -16,7 +16,9 @@ A **Fairy** is a small, flying companion mob found naturally or spawned out of a
 
 ## Chest Loot
 
-Fairies spawn naturally upon chunk generation and do not respawn in Flower Forests. Fairies are summoned from a [Fairy in a Bottle](https://github.com/limesplatus/unbound/wiki/Fairy-in-a-Bottle)
+Fairies spawn naturally in Flower Forests, and with the mod Terralith, in Moonlight Groves/Valleys. They spawn once upon chunk generation and do not respawn.
+
+Fairies can be summoned from a [Fairy in a Bottle](https://github.com/limesplatus/unbound/wiki/Fairy-in-a-Bottle)
 
 
 # Home Position & Idle Movement
