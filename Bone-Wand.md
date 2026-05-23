@@ -1,5 +1,4 @@
-A **Bone Wand** is a mainhand/offhand tool used to place temporary bone blocks within a short range, mid-air directly in front of you. 
-
+A **Bone Wand** is a mainhand/offhand tool used to place temporary bone blocks within a short range, mid-air directly in front of the user.
 Unlike regular block placement, it does not require placement on a surface, allowing for mid-air block placement and easier bridging. 
 
 
