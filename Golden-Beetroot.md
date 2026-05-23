@@ -35,3 +35,6 @@ structory:mood/farmer
 structory:outcast/settlement
 
 ```
+# Trivia
+- The item is shaped like a heart
+- Inspired by Big Hearty Beetroot from Breath of the Wild
