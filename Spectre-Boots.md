@@ -28,7 +28,7 @@ Craft with the following recipe:
 <img width="516" height="277" alt="image" src="https://github.com/user-attachments/assets/02f7657a-6f7a-43b1-bdde-265d7540df83" />
 
 
-<img width="2559" height="1454" alt="image" src="https://github.com/user-attachments/assets/cbaf3f31-cc2c-4425-96ed-1be97029fe09" />
+<img width="700" height="" alt="image" src="https://github.com/user-attachments/assets/cbaf3f31-cc2c-4425-96ed-1be97029fe09" />
 
 *Sprinting with Spectre Boots*
 
