@@ -18,7 +18,7 @@ Unlike regular block placement, it does not require placement on a surface, allo
 
 ***
 
-<img width="500" height="" alt="image" src="https://github.com/user-attachments/assets/f73ed247-42c0-494e-bd77-10f30e2b142f" />
+<img width="800" height="" alt="image" src="https://github.com/user-attachments/assets/f73ed247-42c0-494e-bd77-10f30e2b142f" />
 
 *The bone wand being used to escape mobs*
 
