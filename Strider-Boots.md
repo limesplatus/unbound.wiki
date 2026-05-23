@@ -32,3 +32,9 @@ A jump cannot be performed while sinking in lava, but can be performed if rising
 Craft with the following recipe:
 
 <img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/25b91758-0b5e-4cfa-b0a3-167a21ac098b" />
+
+***
+
+<img width="700" height="" alt="image" src="https://github.com/user-attachments/assets/e5d95615-e863-4922-a19a-468c957f102a" />
+
+*Performing a lava jump right before touching lava*
