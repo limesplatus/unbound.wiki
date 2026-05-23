@@ -16,6 +16,12 @@ Unlike regular block placement, it does not require placement on a surface, allo
 
 <img width="128" height="128" alt="unboundsprites (6)" src="https://github.com/user-attachments/assets/f7df4ad2-fa80-411c-b387-a2ca1ed516c0" />
 
+***
+
+<img width="500" height="" alt="image" src="https://github.com/user-attachments/assets/f73ed247-42c0-494e-bd77-10f30e2b142f" />
+
+*The bone wand being used to escape mobs*
+
 # Use
 
 While holding, a particle preview will appear in front of the player, revealing the placement position of the Bone Block. 
