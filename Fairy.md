@@ -6,7 +6,7 @@ A **Fairy** is a small, flying companion mob found naturally or spawned out of a
 | STATS                     |    |  
 |---------------------------|----|
 | Health | 4 (**2** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
-| Idle Home Movement Radius | 12 blocks|  
+| Idle Home Movement Radius | 16 blocks|  
 | Search I - Ore Search Range| 12 blocks |  
 | Search  II - Ore search from players' eyes | 32 blocks| 
 | Loot | None |
