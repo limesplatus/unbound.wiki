@@ -1,5 +1,5 @@
 
-**Confetti Creepers** are a rare, slightly faster variant of creepers that spawn throughout the overworld, replacing a creeper spawn and dropping [Confetti](https://github.com/limesplatus/unbound/wiki/Confetti).
+**Confetti Creepers** are a rare, slightly faster, but non-griefing variant of creepers that spawn throughout the overworld, replacing a creeper spawn and dropping [Confetti](https://github.com/limesplatus/unbound/wiki/Confetti).
 
 <img width="512" height="" alt="image" src="https://github.com/user-attachments/assets/37d365aa-41e1-4aa8-aa8d-d90dab0f4d7b" />
 
