@@ -6,7 +6,7 @@
 | STATS                     |    |  
 |---------------------------|----|
 | Spawns | 2 Skeletons, 2 Phantoms|  
-| Spawn Chance from Lightning| 10%<br>20% (With Insomnia <img width="16" src="https://github.com/user-attachments/assets/8c8203a0-54fe-4385-b0b8-d0d263ee50a5" />) 
+| Spawn Chance from Lightning| 12.5%<br>25% (With Insomnia <img width="16" src="https://github.com/user-attachments/assets/8c8203a0-54fe-4385-b0b8-d0d263ee50a5" />) 
 | Skeleton Health | 20 (**10** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Phantom Health | 20 (**10** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Bomb Stats | [Based on Bomb Item](https://github.com/limesplatus/unbound/wiki/Bomb)|  
