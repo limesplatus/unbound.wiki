@@ -8,7 +8,7 @@ A **Glow Slime** is an aggressive variant of slimes with increased health that s
 | Spawns in Groups of | 2 (66% chance)<br>3 (33% chance) |  
 | Spawn Chance| 6% (y<=16)<br>12% (y<=-16)
 | Spawn derived from | Creeper|
-| Health | 35 (**17.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
+| Health | 30 (**15** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |  
 | Attack Damage| 5 (**2.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) | 
 | Gas Damage| 5 (**2.5** <img width="12" src="https://github.com/user-attachments/assets/60cb933f-578a-495e-a5c3-2818024051b3" />) |   
 | Size variation | 2.2, 2.4, 2.6, 2.8|  
