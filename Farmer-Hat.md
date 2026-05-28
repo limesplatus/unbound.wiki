@@ -18,7 +18,7 @@
 
 ## Trading
 
-Farmer hats can be obtained by buying it for 15 emeralds from a level 3 Farmer villager
+Farmer hats can be obtained by buying it for 15 emeralds from a level 2 Farmer villager
 
 ## Loot
 
