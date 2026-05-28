@@ -13,7 +13,7 @@ Amulets are equipped in the offhand and are unbreakable.
 <img width="128" height="" alt="image" src="https://github.com/user-attachments/assets/be093f96-430b-4b08-98c8-b5e1f46364d7" />
 
 # Obtaining
-Shepherd villagers will trade Herding Amulets for 15 emeralds at Novice level (1/5)
+Shepherd villagers will trade Herding Amulets for 12 emeralds at Novice level (1/5)
 
 
 
