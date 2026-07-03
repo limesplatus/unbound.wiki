@@ -6,7 +6,7 @@
 |---------------------------|----|
 | Armor                | 3 | 
 | Slot | Chest | 
-| Durability |  900  |  
+| Durability |  500 (50% when dashing of losing durability)|  
 | Repair Item | Iron Chestplate |
 | Enchantable | ✓ |
 | Dash Distance | 1.4 blocks  |  
